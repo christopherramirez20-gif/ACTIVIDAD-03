@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ACTIVIDAD 03/ACTIVIDAD 03.vcxproj" />
+</Solution>
